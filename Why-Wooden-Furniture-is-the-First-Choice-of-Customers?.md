@@ -1,0 +1,3 @@
+The durability and convenience of construction have made wood the preferable choice when crafting furniture. Throughout history, various types of wood created fashionable and functional furniture for kings and peasants. However, choosing between the materials like glass, metal, iron, wood, and many others is hard work. Hence, visit Lotus Furniture, the **[best furniture showroom in Patna](https://fmtoq.com/read-blog/80072_why-wooden-furniture-is-the-first-choice-of-customers.html)**, which brings all preferable quality wooden furniture.
+
+![](https://www.lotusfurnitures.in/wp-content/uploads/2020/05/cdee5c61972585.5a8086759259e-1536x960.jpg)
